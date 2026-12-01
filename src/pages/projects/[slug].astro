@@ -1,5 +1,4 @@
 ---
-import { toHtml } from "@draftbase/renderer";
 import Base from "../../layouts/Base.astro";
 import { getAll, url, type Profile, type Project } from "../../lib/draftbase";
 
@@ -15,7 +14,7 @@ export async function getStaticPaths() {
 }
 
 const { project, profile } = Astro.props;
-const body = await toHtml(project.fields.body ?? "");
+const body = project.fields.body ?? "";
 const name = profile?.fields.name ?? "Portfolio";
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 

@@ -1,5 +1,4 @@
 ---
-import { toHtml } from "@draftbase/renderer";
 import Base from "../layouts/Base.astro";
 import { getAll, url, type Faq, type Profile, type Project } from "../lib/draftbase";
 
@@ -10,7 +9,7 @@ const [[profile], projects, faqs] = await Promise.all([
 ]);
 const sorted = projects.sort((a, b) => (b.fields.year ?? 0) - (a.fields.year ?? 0));
 const ordered = faqs.sort((a, b) => (a.fields.order ?? 0) - (b.fields.order ?? 0));
-const bio = profile ? await toHtml(profile.fields.bio) : "";
+const bio = profile ? profile.fields.bio : "";
 const name = profile?.fields.name ?? "Portfolio";
 const site = new URL(url(), Astro.site).href;
 

@@ -51,8 +51,8 @@ const myProfile: Profile = {
 
 const myProjects: Project[] = [
   {
-    slug: "Entorno de simulación vial",
-    title: "Entorno de simulación vial",
+    slug: " 1",
+    title: "1",
     summary: "Mi primer juego de plataformas basado en la pelicula homonima.",
     year: 2025,
     cover: {
@@ -63,8 +63,8 @@ const myProjects: Project[] = [
     liveUrl: "https://merlybriz.github.io",
   },
   {
-    slug: "Diseño de piezas 3d, Ajedrez",
-    title: "Diseño de piezas 3d, Ajedrez",
+    slug: "2",
+    title: "2",
     summary: "Cambiá este texto por tu segundo proyecto.",
     year: 2026,
     cover: {
@@ -75,8 +75,8 @@ const myProjects: Project[] = [
     liveUrl: "",
   },
     {
-    slug: "Cementerio 3d",
-    title: "Cementerio 3d",
+    slug: "3",
+    title: "3",
     summary: "Escena completa hecha en Blender 3d con un mausoleo como objeto principal hecha desde el boceto a mano hasta la animación final. ",
     year: 2026,
     cover: {
@@ -87,19 +87,19 @@ const myProjects: Project[] = [
     liveUrl: "",
   },
   {
-    slug: "Rocky",
-    title: "Proyecto 4",
+    slug: "4",
+    title: "4",
     summary: "Acá poné de qué trata.",
     year: 2026,
     cover: {
       url: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800",
-      altText: "Proyecto 4",
+      altText: "Ajedrez 3d",
     },
     body: "<p>Acá escribís de qué trata este proyecto.</p>",
     liveUrl: "",
   },
   {
-    slug: "Practicajero",
+    slug: "5",
     title: "Proyecto 5",
     summary: "Acá poné de qué trata.",
     year: 2026,
@@ -111,8 +111,8 @@ const myProjects: Project[] = [
     liveUrl: "",
   },
   {
-    slug: "Nexo 1: Diseño de casa futurista",
-    title: "Nexo 1: Diseño de casa futurista",
+    slug: "6",
+    title: "6",
     summary: "Acá poné de qué trata.",
     year: 2026,
     cover: {

@@ -53,7 +53,7 @@ const myProjects: Project[] = [
   {
     slug: "Entorno de Simulación Vial",
     title: "Entorno de Simulación Vial",
-    summary: "",
+    summary: "Blender 3D",
     year: 2026,
     cover: {
       url: "/vial.png",
@@ -65,7 +65,7 @@ const myProjects: Project[] = [
   {
     slug: "Ajedrez 3D",
     title: "Ajedrez 3D",
-    summary: "Cambiá este texto por tu segundo proyecto.",
+    summary: "Fusion Hub",
     year: 2026,
     cover: {
       url: "/ajedrez.png",
@@ -77,34 +77,34 @@ const myProjects: Project[] = [
     {
     slug: "Cementerio 3D",
     title: "Cementerio 3D",
-    summary: "Escena completa hecha en Blender 3d con un mausoleo como objeto principal hecha desde el boceto a mano hasta la animación final. ",
+    summary: "Blender 3D",
     year: 2026,
     cover: {
       url: "/mausoleo.png",
       altText: "Cementerio 3D",
     },
-    body: "<p>Acá escribís de qué trata este proyecto.</p>",
+    body:"Escena completa hecha en Blender 3d con un mausoleo como objeto principal hecha desde el boceto a mano hasta la animación final. ",
     liveUrl: "",
   },
   {
     slug: "Rocky",
     title: "Rocky",
-    summary: "<p><strong>Rocky</strong>  Es un juego retro 2d donde jugador encarna al boxeador entrenando y superando obstáculos en las calles de Filadelfia con el objetivo de avanzar hasta el museo de arte de la ciudad. Fue desarrollado en el marco de la materia desarrollo de software de simuladores 2d.</p><p>Lo hice con Construct2, hecho para ordenadores y publicado para que se pueda jugar gratis en el navegador.</p>",
+    summary: "Construct 2",
     year: 2026,
     cover: {
       url: "/Rocky.png",
       altText: "Rocky",
     },
-    body: "<p>Acá escribís de qué trata este proyecto.</p>",
+    body:"Es un juego retro 2d donde jugador encarna al boxeador entrenando y superando obstáculos en las calles de Filadelfia con el objetivo de avanzar hasta el museo de arte de la ciudad. Fue desarrollado en el marco de la materia desarrollo de software de simuladores 2d.</p><p>Lo hice con Construct2, hecho para ordenadores y publicado para que se pueda jugar gratis en el navegador.",
     liveUrl: "",
   },
   {
     slug: "PractiCajero",
     title: "PractiCajero",
-    summary: "Acá poné de qué trata.",
+    summary: "Unity",
     year: 2026,
     cover: {
-      url: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800",
+      url: "/practicajero.png",
       altText: "PractiCajero",
     },
     body: "<p>Acá escribís de qué trata este proyecto.</p>",
@@ -113,13 +113,13 @@ const myProjects: Project[] = [
   {
     slug: "Nexo 1",
     title: "Nexo 1",
-    summary: "Acá poné de qué trata.",
+    summary: "Unity",
     year: 2026,
     cover: {
       url: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800",
       altText: "Nexo 1",
     },
-    body: "<p>Acá escribís de qué trata este proyecto.</p>",
+    body: "Desarrollo de un recorrido interactivo 3D",
     liveUrl: "",
   },
 ];

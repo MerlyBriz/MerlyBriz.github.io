@@ -65,12 +65,12 @@ if (ordered.length > 0) {
 		<div>
 			<h1>{name}</h1>
 			<p>{profile?.fields.headline}</p>
-			<a class="button" href="#work">View work</a>
+			<a class="button" href="#work">Ver Proyecto </a>
 		</div>
 	</section>
 
 	<section id="work" class="wrap" style="padding-bottom:48px">
-		<h2 class="section-title">Selected work</h2>
+		<h2 class="section-title">Proyectos Seleccionados</h2>
 		<ul class="projects">
 			{
 				sorted.map((project) => (
@@ -112,8 +112,8 @@ if (ordered.length > 0) {
 	</section>
 
 	<section id="contact" class="faq" style="text-align:center;padding-bottom:0">
-		<h2>Get in touch</h2>
-		<p class="muted">Available for freelance and contract work.</p>
+		<h2>Contactame</h2>
+		<p class="muted">Disponible para proyectos freelance.</p>
 		{
 			profile?.fields.email && (
 				<a class="button" href={`mailto:${profile.fields.email}`}>
@@ -126,7 +126,7 @@ if (ordered.length > 0) {
 	{
 		ordered.length > 0 && (
 			<section class="faq">
-				<h2 class="section-title">Frequently asked questions</h2>
+				<h2 class="section-title">Preguntas Frecuentes</h2>
 				{ordered.map((faq) => (
 					<details>
 						<summary>{faq.fields.question}</summary>

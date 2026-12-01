@@ -54,7 +54,7 @@ const myProjects: Project[] = [
     slug: " 1",
     title: "1",
     summary: "Mi primer juego de plataformas basado en la pelicula homonima.",
-    year: 2025,
+    year: 2026,
     cover: {
       url: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800",
       altText: "Rocky juego",

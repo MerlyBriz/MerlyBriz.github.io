@@ -150,8 +150,7 @@ const myProjects: Project[] = [
       { url: "/nexo-3.png", altText: "Nexo 1" },
       { url: "/nexo-4.png", altText: "Nexo 1" },
     ],
-    body: "Desarrollo de un recorrido interactivo 3D. Es una simulación virtual orientada a la presentación inmobiliaria y/o de desarrollo urbano de alta gama. El objetivo principal es ofrecer una presentación de una vivienda futurista donde el usuario no solo observe la arquitectura y el diseño de interiores, sino que experimente la habitabilidad del espacio a través de la interacción directa con la domótica (conjunto de tecnologías aplicadas a la automatización y control inteligente de una vivienda) y los sistemas integrados de la casa.
-",
+    body: "Desarrollo de un recorrido interactivo 3D. Es una simulación virtual orientada a la presentación inmobiliaria y/o de desarrollo urbano de alta gama. El objetivo principal es ofrecer una presentación de una vivienda futurista donde el usuario no solo observe la arquitectura y el diseño de interiores, sino que experimente la habitabilidad del espacio a través de la interacción directa con la domótica (conjunto de tecnologías aplicadas a la automatización y control inteligente de una vivienda) y los sistemas integrados de la casa.",
     liveUrl: "",
   },
 ];

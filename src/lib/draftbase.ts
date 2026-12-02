@@ -129,7 +129,7 @@ const myProjects: Project[] = [
       altText: "PractiCajero",
     },
     gallery: [
-      { url: "/practicajero-2.png", altText: "PractiCajero" },
+      { url: "/practicajero-.png", altText: "PractiCajero" },
       { url: "/practicajero-3.png", altText: "PractiCajero" },
       { url: "/practicajero-4.png", altText: "PractiCajero" },
     ],

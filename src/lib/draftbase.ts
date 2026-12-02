@@ -132,9 +132,9 @@ const myProjects: Project[] = [
       altText: "PractiCajero",
     },
     gallery: [
-      { url: "/practicajero2.png", altText: "PractiCajero" },
-      { url: "/practicajero3.png", altText: "PractiCajero" },
-      { url: "/practicajero4.png", altText: "PractiCajero" },
+      { url: "/practicajero2.png", altText: "Practicajero" },
+      { url: "/practicajero3.png", altText: "Practicajero" },
+      { url: "/practicajero4.png", altText: "Practicajero" },
     ],
     body: "Es una simulación creada con el objetivo de promover la autonomía digital e inclusión financiera de los usuarios mediante un entorno interactivo, seguro y accesible para el aprendizaje del uso de cajeros automáticos. Los principales destinatarios son adultos mayores en alfabetización digital, personas con discapacidad cognitiva o cualquier persona que desee practicar en un cajero.",
     liveUrl: "",

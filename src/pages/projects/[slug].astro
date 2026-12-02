@@ -63,7 +63,7 @@ const schema = [
 					<>
 						{" · "}
 						<a href={project.fields.liveUrl} rel="noopener noreferrer">
-							Visit site
+							Inicio
 						</a>
 					</>
 				)
@@ -78,6 +78,16 @@ const schema = [
 				/>
 			)
 		}
+		{
+			{
+  project.fields.gallery && (
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 24px">
+      {project.fields.gallery.map((img) => (
+        <img src={img.url} alt={img.altText ?? project.fields.title} style="width:100%;border-radius:12px" />
+      ))}
+    </div>
+  )
+}}
 		<div class="db-content" set:html={body} />
 	</article>
 </Base>

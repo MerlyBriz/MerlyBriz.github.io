@@ -22,6 +22,7 @@ export interface Project {
   summary: string;
   year: number;
   cover?: Media;
+  gallery?: Media[];
   body: string;
   liveUrl?: string;
 }
@@ -39,7 +40,7 @@ export interface Entry<T> {
 const myProfile: Profile = {
   name: "Merly Briz",
   headline: "Desarrolladora de Software",
-  bio: "<p>Hola, soy Merlina Brizuela, egresada de la Tecnicatura en Desarrollo de Software, con orientación en simulaciones.Hago simulaciones, juegos y experiencias interactivas. Me gusta crear mundos con historia, personajes, diseño, narrativa y jugabilidad.</p><p>Trabajo principalmente con Unity, Blender 3d y la implementación de IA. Me interesa seguir creciendo con cada proyecto por lo que sigo capacitandome constantemente.</p>",
+  bio: "<p>Hola, soy Merlina Brizuela, egresada de la Tecnicatura en Desarrollo de Software. Me especializo principalmente en simulaciones, juegos y experiencias interactivas. Me gusta crear mundos con historia, personajes, diseño, narrativa y jugabilidad.</p><p>Trabajo sobre todo con Unity, Blender 3d y la implementación de IA. Me interesa seguir creciendo con cada proyecto por lo que sigo capacitandome constantemente.</p>",
   email: "merlinabrizuela@gmail.com",
   githubUrl: "https://github.com/MerlyBriz",
   linkedinUrl: "",
@@ -59,7 +60,12 @@ const myProjects: Project[] = [
       url: "/vial.png",
       altText: "Entorno de Simulación Vial",
     },
-    body: "",
+    gallery: [
+      { url: "/vial2.png", altText: "Entorno de Simulación Vial" },
+      { url: "/vial3.png", altText: "Entorno de Simulación Vial" },
+      { url: "/vial4.png", altText: "Entorno de Simulación Vial" },
+    ],
+    body: "Es una escena 3d creada para una posible simulación vial. Presenta una herramienta estrategica para una representación urbana que permita la evaluación de distintos parametros, escenarios y comportamientos en tiempo real. Incluye elementos 3d que van desde casas y edificios hasta semaforos, vehiculos y peatones.",
     liveUrl: "https://merlybriz.github.io",
   },
   {
@@ -71,7 +77,12 @@ const myProjects: Project[] = [
       url: "/ajedrez.png",
       altText: "Ajedrez 3D",
     },
-    body: "<p>Acá escribís de qué trata tu segundo proyecto, cómo lo hiciste y qué aprendiste.</p>",
+    gallery: [
+      { url: "/ajedrez-2.png", altText: "Ajedrez 3D" },
+      { url: "/ajedrez-3.png", altText: "Ajedrez 3D" },
+      { url: "/ajedrez-4.png", altText: "Ajedrez 3D" },
+    ],
+    body: "<p> Incluye el diseño completo de las seis piezas principales de un ajedrez. Las mismas fueron realizadas a escala y teniendo en cuenta que los elementos no se vean como elementos individuales sino que correspondan a una misma familia de producto. </p>",
     liveUrl: "",
   },
     {
@@ -83,7 +94,12 @@ const myProjects: Project[] = [
       url: "/mausoleo.png",
       altText: "Cementerio 3D",
     },
-    body:"Escena completa hecha en Blender 3d con un mausoleo como objeto principal hecha desde el boceto a mano hasta la animación final. ",
+    gallery: [
+      { url: "/mausoleo-2.png", altText: "Cementerio 3D" },
+      { url: "/mausoleo-3.png", altText: "Cementerio 3D" },
+      { url: "/mausoleo-4.png", altText: "Cementerio 3D" },
+    ],
+    body:"Se trata de una escena completa hecha con un mausoleo como objeto principal desde el boceto a mano hasta la animación final. Proceso de creación: utilicé imagenes de referencias, respetando las mismas, con las herramientas que ofrece Blender mas distintos modificadores realicé los assets fundamentales para la finalización del trabajo  ",
     liveUrl: "",
   },
   {
@@ -95,7 +111,12 @@ const myProjects: Project[] = [
       url: "/Rocky.png",
       altText: "Rocky",
     },
-    body:"Es un juego retro 2d donde jugador encarna al boxeador entrenando y superando obstáculos en las calles de Filadelfia con el objetivo de avanzar hasta el museo de arte de la ciudad. Fue desarrollado en el marco de la materia desarrollo de software de simuladores 2d.</p><p>Lo hice con Construct2, hecho para ordenadores y publicado para que se pueda jugar gratis en el navegador.",
+    gallery: [
+      { url: "/Rocky-2.png", altText: "Rocky" },
+      { url: "/Rocky-3.png", altText: "Rocky" },
+      { url: "/Rocky-4.png", altText: "Rocky" },
+    ],
+    body:"Es un juego retro 2d donde jugador encarna al boxeador entrenando y superando obstáculos en las calles de Filadelfia con el objetivo de avanzar hasta el museo de arte de la ciudad. Fue desarrollado en el marco de la materia desarrollo de software de simuladores 2d.</p><p>Hecho para ordenadores y publicado en Netlify para que se pueda jugar gratis en el navegador.",
     liveUrl: "",
   },
   {
@@ -107,7 +128,12 @@ const myProjects: Project[] = [
       url: "/practicajero.png",
       altText: "PractiCajero",
     },
-    body: "<p>Acá escribís de qué trata este proyecto.</p>",
+    gallery: [
+      { url: "/practicajero-2.png", altText: "PractiCajero" },
+      { url: "/practicajero-3.png", altText: "PractiCajero" },
+      { url: "/practicajero-4.png", altText: "PractiCajero" },
+    ],
+    body: "Es una simulación creada con el objetivo de promover la autonomía digital e inclusión financiera de los usuarios mediante un entorno interactivo, seguro y accesible para el aprendizaje del uso de cajeros automáticos. Los principales destinatarios son adultos mayores en alfabetización digital, personas con discapacidad cognitiva o cualquier persona que desee practicar en un cajero.",
     liveUrl: "",
   },
   {
@@ -119,7 +145,13 @@ const myProjects: Project[] = [
       url: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800",
       altText: "Nexo 1",
     },
-    body: "Desarrollo de un recorrido interactivo 3D",
+    gallery: [
+      { url: "/nexo-2.png", altText: "Nexo 1" },
+      { url: "/nexo-3.png", altText: "Nexo 1" },
+      { url: "/nexo-4.png", altText: "Nexo 1" },
+    ],
+    body: "Desarrollo de un recorrido interactivo 3D. Es una simulación virtual orientada a la presentación inmobiliaria y/o de desarrollo urbano de alta gama. El objetivo principal es ofrecer una presentación de una vivienda futurista donde el usuario no solo observe la arquitectura y el diseño de interiores, sino que experimente la habitabilidad del espacio a través de la interacción directa con la domótica (conjunto de tecnologías aplicadas a la automatización y control inteligente de una vivienda) y los sistemas integrados de la casa.
+",
     liveUrl: "",
   },
 ];

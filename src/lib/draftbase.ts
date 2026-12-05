@@ -64,7 +64,7 @@ const myProjects: Project[] = [
       { url: "/vial2.png", altText: "Entorno de Simulación Vial" },
       { url: "/vial3.png", altText: "Entorno de Simulación Vial" },
     ],
-    body: "Es una escena 3d creada para una posible simulación vial. Presenta una herramienta estrategica para una representación urbana que permita la evaluación de distintos parametros, escenarios y comportamientos en tiempo real. Incluye elementos 3d que van desde casas y edificios hasta semaforos, vehiculos y peatones.",
+    body: "Escena 3D interactiva desarrollada como base para una simulación vial. Funciona como una herramienta estratégica para la representación urbana, permitiendo evaluar en tiempo real distintos parámetros, escenarios y comportamientos.Incluye elementos modelados en 3D como viviendas, edificios, semáforos, vehículos y peatones, conformando un entorno urbano completo y funcional.",
     liveUrl: "https://merlybriz.github.io",
   },
   {
@@ -84,7 +84,7 @@ const myProjects: Project[] = [
       { url: "/ajedrez6.png", altText: "Ajedrez 3D" },
       { url: "/ajedrez7.png", altText: "Ajedrez 3D" },
     ],
-    body: "<p> Incluye el diseño completo de las seis piezas principales de un ajedrez. Las mismas fueron realizadas a escala y teniendo en cuenta que los elementos no se vean como elementos individuales sino que correspondan a una misma familia de producto. </p>",
+    body: "Incluye el diseño completo de las seis piezas principales del ajedrez. Todas fueron modeladas a escala y bajo un mismo lenguaje visual, para que no se perciban como elementos aislados, sino como parte de una misma familia de producto.",
     liveUrl: "",
   },
     {
@@ -100,7 +100,7 @@ const myProjects: Project[] = [
       { url: "/mausoleo2.png", altText: "Cementerio 3D" },
       { url: "/mausoleo3.png", altText: "Cementerio 3D" },
     ],
-    body:"Se trata de una escena completa hecha con un mausoleo como objeto principal desde el boceto a mano hasta la animación final. Proceso de creación: utilicé imagenes de referencias, respetando las mismas, con las herramientas que ofrece Blender mas distintos modificadores realicé los assets fundamentales para la finalización del trabajo  ",
+    body:"Proyecto completo que gira en torno a un mausoleo como pieza central, abarcando desde la conceptualización en papel hasta la animación terminada. Me basé en referencias fotográficas, siguiendo sus lineamientos, y generé los componentes clave en Blender aprovechando sus herramientas y modificadores.",
     liveUrl: "",
   },
   {
@@ -116,11 +116,10 @@ const myProjects: Project[] = [
       { url: "/rocky2.png", altText: "Rocky" },
       { url: "/rocky3.png", altText: "Rocky" },
       { url: "/rocky4.png", altText: "Rocky" },
-      { url: "/rocky5.png", altText: "Rocky" },
       { url: "/rocky6.png", altText: "Rocky" },
     ],
     body:"Es un juego retro 2d donde jugador encarna al boxeador entrenando y superando obstáculos en las calles de Filadelfia con el objetivo de avanzar hasta el museo de arte de la ciudad. Fue desarrollado en el marco de la materia desarrollo de software de simuladores 2d.</p><p>Hecho para ordenadores y publicado en Netlify para que se pueda jugar gratis en el navegador.",
-    liveUrl: "",
+    liveUrl: "https://merlinabrizuela-rocky.netlify.app/",
   },
   {
     slug: "PractiCajero",
@@ -145,15 +144,18 @@ const myProjects: Project[] = [
     summary: "Unity",
     year: 2026,
     cover: {
-      url: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800",
+      url: "https:/nexo1",
       altText: "Nexo 1",
     },
     gallery: [
-      { url: "/nexo-2.png", altText: "Nexo 1" },
-      { url: "/nexo-3.png", altText: "Nexo 1" },
-      { url: "/nexo-4.png", altText: "Nexo 1" },
+      { url: "/nexo2.png", altText: "Nexo 1" },
+      { url: "/nexo3.png", altText: "Nexo 1" },
+      { url: "/nexo4.png", altText: "Nexo 1" },
+      { url: "/nexo5.png", altText: "Nexo 1" },
+      { url: "/nexo6.png", altText: "Nexo 1" },
+      { url: "/nexo7.png", altText: "Nexo 1" },
     ],
-    body: "Desarrollo de un recorrido interactivo 3D. Es una simulación virtual orientada a la presentación inmobiliaria y/o de desarrollo urbano de alta gama. El objetivo principal es ofrecer una presentación de una vivienda futurista donde el usuario no solo observe la arquitectura y el diseño de interiores, sino que experimente la habitabilidad del espacio a través de la interacción directa con la domótica (conjunto de tecnologías aplicadas a la automatización y control inteligente de una vivienda) y los sistemas integrados de la casa.",
+    body: "Desarrollo de un recorrido interactivo 3D. Es una simulación virtual orientada a la presentación inmobiliaria y/o de desarrollo urbano de alta gama. El objetivo principal es ofrecer una vivienda futurista donde el usuario no solo observe la arquitectura y el diseño de interiores, sino que experimente la habitabilidad del espacio a través de la interacción directa con la domótica (conjunto de tecnologías aplicadas a la automatización y control inteligente de una vivienda) y los sistemas integrados de la casa.",
     liveUrl: "",
   },
 ];

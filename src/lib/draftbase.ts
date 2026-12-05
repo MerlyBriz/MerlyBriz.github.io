@@ -144,7 +144,7 @@ const myProjects: Project[] = [
     summary: "Unity",
     year: 2026,
     cover: {
-      url: "https:/nexo1",
+      url: "/nexo1",
       altText: "Nexo 1",
     },
     gallery: [

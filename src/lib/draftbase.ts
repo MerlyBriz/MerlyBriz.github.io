@@ -44,10 +44,6 @@ const myProfile: Profile = {
   email: "merlinabrizuela@gmail.com",
   githubUrl: "https://github.com/MerlyBriz",
   linkedinUrl: "",
-  avatar: {
-    url: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200",
-    altText: "Merly Briz",
-  },
 };
 
 const myProjects: Project[] = [

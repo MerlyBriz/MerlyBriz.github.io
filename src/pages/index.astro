@@ -51,7 +51,7 @@ if (ordered.length > 0) {
 	name={name}
 	schema={schema}
 >
-	<section class="hero">
+	<section class="hero" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;width:100%">
 		{
 			profile?.fields.avatar?.url && (
 				<img
@@ -62,7 +62,7 @@ if (ordered.length > 0) {
 				/>
 			)
 		}
-		<div>
+		<div style="display:flex;flex-direction:column;align-items:center;text-align:center">
 			<h1>{name}</h1>
 			<p>{profile?.fields.headline}</p>
 			<a class="button" href="#work">Ver Proyecto </a>
